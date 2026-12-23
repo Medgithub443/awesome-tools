@@ -1,7 +1,5 @@
 # awesome-tools
 
-# Awesome Windows & AI Toolkit
-
 A curated, lightweight set of daily tools for Windows. No bloated suites or unnecessary background services—only fast utilities that get the job done.
 
 ## 🛠 System & Utilities
