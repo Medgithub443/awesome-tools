@@ -9,7 +9,7 @@ A curated, lightweight set of daily tools for Windows. No bloated suites or unne
 * **[Radmin VPN](https://radmin-vpn.com)** — Simple, zero-config virtual local network tool.
 * **[Inno Setup](https://jrsoftware.org)** — Reliable compiler for building lightweight Windows installers.
 * **[LuxDim](https://github.com/Medgithub443/LuxDim)** — Lightweight screen dimmer utility for Windows with overlay support when minimum hardware brightness isn't enough.
-* **[Paste Into File]((https://github.com/eltos/PasteIntoFile)** — Adds a context menu option to save clipboard text or images directly as a file in the current folder.
+* **[Paste Into File](https://github.com/eltos/PasteIntoFile)** — Adds a context menu option to save clipboard text or images directly as a file in the current folder.
 
 ## 🐍 Python & AI
 
