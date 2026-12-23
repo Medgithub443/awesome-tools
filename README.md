@@ -4,7 +4,7 @@ A curated, lightweight set of daily tools for Windows. No bloated suites or unne
 
 ## 🛠 System & Utilities
 
-* **[MarkPad][(https://github.com)](https://github.com/sftwrdotdev/Markpad)** — Ultra-lightweight Markdown viewer and editor that opens instantly without eating RAM.
+* **[MarkPad](https://github.com/sftwrdotdev/Markpad)** — Ultra-lightweight Markdown viewer and editor that opens instantly without eating RAM.
 * **[Revo Uninstaller](https://revouninstaller.com)** — Clean software removal that strips leftover files and registry entries.
 * **[Radmin VPN](https://radmin-vpn.com)** — Simple, zero-config virtual local network tool.
 * **[Inno Setup](https://jrsoftware.org)** — Reliable compiler for building lightweight Windows installers.
