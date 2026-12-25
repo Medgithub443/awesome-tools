@@ -8,7 +8,7 @@ A curated, lightweight set of daily tools for Windows. No bloated suites or unne
 * **[Revo Uninstaller](https://revouninstaller.com)** — Clean software removal that strips leftover files and registry entries.
 * **[Radmin VPN](https://radmin-vpn.com)** — Simple, zero-config virtual local network tool.
 * **[Inno Setup](https://jrsoftware.org)** — Reliable compiler for building lightweight Windows installers.
-* **[LuxDim](https://github.com/Medgithub443/LuxDim)** — Lightweight screen dimmer utility for Windows with overlay support when minimum hardware brightness isn't enough.
+* **[LuxDim](https://github.com/Medgithub443/LuxDim)** — Lightweight screen utility for Windows.
 * **[Paste Into File](https://github.com/eltos/PasteIntoFile)** — Adds a context menu option to save clipboard text or images directly as a file in the current folder.
 * **[SoundSwitch](https://github.com/Belphemur/SoundSwitch)** — offers you the opportunity to switch your playback and recording devices using simple hotkeys.
 
