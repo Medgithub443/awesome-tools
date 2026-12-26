@@ -11,6 +11,7 @@ A curated, lightweight set of daily tools for Windows. No bloated suites or unne
 * **[LuxDim](https://github.com/Medgithub443/LuxDim)** — Lightweight screen utility for Windows.
 * **[Paste Into File](https://github.com/eltos/PasteIntoFile)** — Adds a context menu option to save clipboard text or images directly as a file in the current folder.
 * **[SoundSwitch](https://github.com/Belphemur/SoundSwitch)** — offers you the opportunity to switch your playback and recording devices using simple hotkeys.
+* **[Tixati](https://tixati.com/)** — best torrent software without ads and bloat.
 
 ## 🐍 Python & AI
 
