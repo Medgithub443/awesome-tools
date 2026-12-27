@@ -13,7 +13,6 @@ A curated, lightweight set of daily tools for Windows. No bloated suites or unne
 * **[SoundSwitch](https://github.com/Belphemur/SoundSwitch)** — offers you the opportunity to switch your playback and recording devices using simple hotkeys.
 OR YOU CAN USE
 * **[AudioSwitch](https://github.com/Medgithub443/AudioSwitch)**
- **[SoundSwitch](https://github.com/Belphemur/SoundSwitch)** — offers you the opportunity to switch your playback and recording devices using simple hotkeys.
 * **[Tixati](https://tixati.com/)** — best torrent software without ads and bloat.
 
 ## 🐍 Python & AI
